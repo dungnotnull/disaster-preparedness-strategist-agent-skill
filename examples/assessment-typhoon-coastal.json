@@ -1,0 +1,38 @@
+{
+  "assessmentId": "TYPHOON-COASTAL-002",
+  "hazardTypes": ["typhoon"],
+  "hazards": [
+    {
+      "id": "H1",
+      "likelihood": "High",
+      "intensity": "Very High",
+      "recurrenceIntervalYears": 8
+    }
+  ],
+  "exposure": [
+    {
+      "id": "E1",
+      "populationAffected": 45000,
+      "criticalAssets": 32,
+      "economicValueAtRisk": 120000000
+    }
+  ],
+  "vulnerabilities": [
+    { "id": "V1", "category": "physical", "severity": "Very High", "description": "Lightweight informal housing below surge level; overhead power lines" },
+    { "id": "V2", "category": "social", "severity": "Moderate", "description": "Tourists unfamiliar with warnings; high dependency ratios in fishing households" },
+    { "id": "V3", "category": "economic", "severity": "High", "description": "Aquaculture and tourism dependence; uninsured small businesses" },
+    { "id": "V4", "category": "environmental", "severity": "High", "description": "Mangrove belt loss reducing surge attenuation; reef degradation" },
+    { "id": "V5", "category": "institutional", "severity": "Moderate", "description": "Forecast-access inequity; building-code enforcement weak in informal areas" }
+  ],
+  "capacities": [
+    { "id": "C1", "category": "institutional", "strength": "High", "description": "National meteorological service with tropical-cyclone warning capability" },
+    { "id": "C2", "category": "individual", "strength": "Moderate", "description": "Household preparedness kits common but not universal" },
+    { "id": "C3", "category": "collective", "strength": "High", "description": "Barangay disaster committees; faith-community shelter networks" },
+    { "id": "C4", "category": "infrastructure", "strength": "Low", "description": "Few engineered cyclone shelters; coastal roads low-lying" }
+  ],
+  "vulnerableGroups": [
+    { "group": "Hospital and care-home residents", "count": 600, "needs": ["medical transport", "oxygen"] },
+    { "group": "Fishing households on shoreline", "count": 3500, "needs": ["boat relocation", "early evacuation"] },
+    { "group": "Tourists (non-local-language)", "count": 2200, "needs": ["translated warnings"] }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "assessmentId": "VOLCANO-FLANK-006",
+  "hazardTypes": ["volcano"],
+  "hazards": [
+    {
+      "id": "H1",
+      "likelihood": "Moderate",
+      "intensity": "High",
+      "recurrenceIntervalYears": 100
+    }
+  ],
+  "exposure": [
+    {
+      "id": "E1",
+      "populationAffected": 15000,
+      "criticalAssets": 6,
+      "economicValueAtRisk": 40000000
+    }
+  ],
+  "vulnerabilities": [
+    { "id": "V1", "category": "physical", "severity": "High", "description": "Settlements within PDC / lahar channels; weak roofs accumulating ash; agriculture on slopes" },
+    { "id": "V2", "category": "social", "severity": "Moderate", "description": "Low evacuation discipline; subsistence farming dependence near volcano" },
+    { "id": "V3", "category": "economic", "severity": "High", "description": "Agriculture and tourism dependence; uninsured livelihoods" },
+    { "id": "V4", "category": "environmental", "severity": "Moderate", "description": "Deforested slopes intensifying lahar; altered hydrology" },
+    { "id": "V5", "category": "institutional", "severity": "Moderate", "description": "Observatory-to-authority chain present but exclusion-zone enforcement inconsistent" }
+  ],
+  "capacities": [
+    { "id": "C1", "category": "institutional", "strength": "High", "description": "Volcanological observatory with real-time seismic / gas / deformation monitoring" },
+    { "id": "C2", "category": "individual", "strength": "Low", "description": "Hazard awareness uneven; few household go-bags" },
+    { "id": "C3", "category": "collective", "strength": "Moderate", "description": "Community wardens and evacuation-route drills in 4 of 7 villages" },
+    { "id": "C4", "category": "infrastructure", "strength": "Low", "description": "Evacuation routes cross lahar channels; no ash-resilient water intake protection" }
+  ],
+  "vulnerableGroups": [
+    { "group": "Slope-village subsistence farmers", "count": 7000, "needs": ["early relocation", "livelihood support"] },
+    { "group": "Livestock-dependent households", "count": 1800, "needs": ["livestock relocation", "fodder support"] },
+    { "group": "Respiratory-vulnerable residents", "count": 900, "needs": ["ash-protection masks", "filtered ventilation shelters"] }
+  ]
+}

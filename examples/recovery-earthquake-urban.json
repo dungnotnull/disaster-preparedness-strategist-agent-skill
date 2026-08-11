@@ -1,0 +1,23 @@
+{
+  "recoveryActions": [
+    "Reconstruct damaged housing to upgraded seismic code (ductile detailing)",
+    "Retrofit all schools and hospitals within 5 km of fault trace",
+    "Mandatory structural assessment and tagging before re-occupancy",
+    "Reinforce critical utility lifelines (power, water, gas) with seismic shutoffs",
+    "Relocate two informal settlements off liquefiable reclaimed land (consent-based, compensated)"
+  ],
+  "hazardRebuiltFor": "earthquake",
+  "inclusionMeasures": [
+    "Include language-minority community representatives in reconstruction committees",
+    "Cash-for-work and livelihood restoration targeting women-headed households",
+    "Accessible temporary shelters for mobility-impaired evacuees",
+    "Psychosocial support for affected children in schools"
+  ],
+  "resilienceMeasures": [
+    "Site-specific microzonation for the two reclaimed-land districts",
+    "Base-isolation for two new critical facilities",
+    "Strengthen code-enforcement and inspection capacity post-recovery",
+    "Expand parametric earthquake insurance for SMEs",
+    "Restore and stabilise slope-edge catchments"
+  ]
+}

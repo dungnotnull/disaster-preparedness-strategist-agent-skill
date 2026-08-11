@@ -1,0 +1,9 @@
+{
+  "hazard": "typhoon",
+  "leadTimeAvailable": "days",
+  "population": 45000,
+  "languages": ["local", "English"],
+  "communicationChannels": ["SMS", "radio", "siren", "television", "social media", "door-to-door"],
+  "existingSystems": ["national meteorological agency cyclone warning", "regional disaster-management authority"],
+  "vulnerableGroups": ["hospital and care-home residents", "fishing households on shoreline", "tourists (non-local-language)", "hearing-impaired", "visually-impaired"]
+}

@@ -1,0 +1,38 @@
+{
+  "assessmentId": "DROUGHT-RAINFED-004",
+  "hazardTypes": ["drought"],
+  "hazards": [
+    {
+      "id": "H1",
+      "likelihood": "High",
+      "intensity": "High",
+      "recurrenceIntervalYears": 7
+    }
+  ],
+  "exposure": [
+    {
+      "id": "E1",
+      "populationAffected": 320000,
+      "criticalAssets": 12,
+      "economicValueAtRisk": 80000000
+    }
+  ],
+  "vulnerabilities": [
+    { "id": "V1", "category": "physical", "severity": "High", "description": "Rain-fed agriculture dependence; leaky distribution; aquifer over-abstraction" },
+    { "id": "V2", "category": "social", "severity": "High", "description": "Marginal pastoralist livelihoods; women/girls bear water-collection burden" },
+    { "id": "V3", "category": "economic", "severity": "High", "description": "Single-crop dependence; uninsured livestock; fragile supply chains" },
+    { "id": "V4", "category": "environmental", "severity": "Moderate", "description": "Degraded rangelands; deforested catchments; aquifer salinisation risk" },
+    { "id": "V5", "category": "institutional", "severity": "High", "description": "Fragmented water governance; weak metering; no drought plan" }
+  ],
+  "capacities": [
+    { "id": "C1", "category": "institutional", "strength": "Low", "description": "No drought-monitoring service; no inter-sectoral drought plan" },
+    { "id": "C2", "category": "individual", "strength": "Moderate", "description": "Some rainwater harvesting; household storage practices" },
+    { "id": "C3", "category": "collective", "strength": "Moderate", "description": "Water-user associations and cooperative fodder banks in some villages" },
+    { "id": "C4", "category": "infrastructure", "strength": "Low", "description": "Limited reservoir storage; no aquifer-recharge programme; aged distribution" }
+  ],
+  "vulnerableGroups": [
+    { "group": "Rain-fed smallholder households", "count": 180000, "needs": ["food assistance", "seed/fodder support", "insurance payout"] },
+    { "group": "Women and girls in water-collection roles", "count": 95000, "needs": ["safe water points", "reduced collection burden"] },
+    { "group": "Pastoralist households", "count": 24000, "needs": ["destocking support", "reserve grazing"] }
+  ]
+}

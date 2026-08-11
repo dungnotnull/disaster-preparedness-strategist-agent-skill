@@ -1,0 +1,38 @@
+{
+  "assessmentId": "EQ-URBAN-003",
+  "hazardTypes": ["earthquake"],
+  "hazards": [
+    {
+      "id": "H1",
+      "likelihood": "Moderate",
+      "intensity": "Very High",
+      "recurrenceIntervalYears": 475
+    }
+  ],
+  "exposure": [
+    {
+      "id": "E1",
+      "populationAffected": 850000,
+      "criticalAssets": 240,
+      "economicValueAtRisk": 3200000000
+    }
+  ],
+  "vulnerabilities": [
+    { "id": "V1", "category": "physical", "severity": "Very High", "description": "Large unreinforced masonry and non-ductile concrete stock; soft-storey buildings" },
+    { "id": "V2", "category": "social", "severity": "Moderate", "description": "Low drop-cover-hold awareness in informal settlements; language minorities" },
+    { "id": "V3", "category": "economic", "severity": "High", "description": "Uninsured housing and SMEs; supply-chain fragility" },
+    { "id": "V4", "category": "environmental", "severity": "Moderate", "description": "Liquefiable reclaimed land in two districts; slope-edge informal settlements" },
+    { "id": "V5", "category": "institutional", "severity": "High", "description": "Old building stock predating current code; limited rapid-assessment capacity" }
+  ],
+  "capacities": [
+    { "id": "C1", "category": "institutional", "strength": "High", "description": "Seismic monitoring network; USAR capacity; contingency plans" },
+    { "id": "C2", "category": "individual", "strength": "Moderate", "description": "Secured heavy furniture in some households; mixed family reconnection plans" },
+    { "id": "C3", "category": "collective", "strength": "Moderate", "description": "Trained community response teams in 40% of districts" },
+    { "id": "C4", "category": "infrastructure", "strength": "Moderate", "description": "Ductile new construction; some retrofitted hospitals; gas seismic shutoffs partial" }
+  ],
+  "vulnerableGroups": [
+    { "group": "Hospitalised patients", "count": 12000, "needs": ["bedridden transport", "oxygen", "dialysis"] },
+    { "group": "High-rise single-staircase residents", "count": 45000, "needs": ["evacuation assistance"] },
+    { "group": "Language-minority informal-settlement residents", "count": 90000, "needs": ["translated warnings", "outreach"] }
+  ]
+}

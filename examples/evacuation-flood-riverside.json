@@ -1,0 +1,13 @@
+{
+  "hazard": "flood",
+  "atRiskPopulation": 12000,
+  "vulnerableGroups": [
+    { "group": "Elderly living alone", "count": 850, "needs": ["mobility assistance", "medical"] },
+    { "group": "Mobility-impaired residents", "count": 320, "needs": ["wheelchair transport"] },
+    { "group": "Non-local-language seasonal labourers", "count": 1400, "needs": ["translated warnings", "outreach"] }
+  ],
+  "shelterCapacity": 1200,
+  "evacuationRoutes": 2,
+  "estimatedClearanceTimeHours": 8,
+  "vehicleAccessPercent": 35
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "./schema.json",
+  "version": "1.0.0",
+  "system": {
+    "name": "disaster-preparedness-strategist",
+    "environment": "development",
+    "log_level": "info",
+    "debug_mode": false
+  },
+  "llm": {
+    "provider": "anthropic",
+    "model": "claude-opus-4-7",
+    "temperature": 0.4,
+    "max_tokens": 8192,
+    "timeout_ms": 120000,
+    "retry": {
+      "max_attempts": 3,
+      "backoff_ms": 1000,
+      "exponential_base": 2
+    }
+  },
+  "features": {
+    "enable_hazard_assessment": true,
+    "enable_vulnerability_capacity": true,
+    "enable_early_warning": true,
+    "enable_evacuation_planning": true,
+    "enable_resilient_infrastructure": true,
+    "enable_land_use_planning": true,
+    "enable_recovery_build_back_better": true,
+    "enable_drought_mitigation": true,
+    "enable_cbdrm": true,
+    "enable_professional_referral": true
+  },
+  "hazard_types": {
+    "supported_hazards": ["flood", "typhoon", "tsunami", "earthquake", "volcano", "drought"],
+    "default_assessment_depth": "standard",
+    "include_climate_projections": true
+  },
+  "validation": {
+    "strict_mode": true,
+    "require_professional_disclaimer": true,
+    "max_hazards_per_assessment": 6,
+    "max_vulnerability_factors": 50,
+    "max_population_groups": 30,
+    "min_evidence_for_confidence": 3
+  },
+  "output": {
+    "format": "structured",
+    "include_metadata": true,
+    "include_confidence_scores": true,
+    "include_source_attribution": true,
+    "timestamp_format": "ISO8601",
+    "language": "en"
+  },
+  "security": {
+    "sanitize_inputs": true,
+    "max_input_length": 100000,
+    "rate_limiting": {
+      "enabled": true,
+      "max_requests_per_minute": 60
+    },
+    "redact_personally_identifiable_information": true
+  },
+  "guardrails": {
+    "forbid_definitive_forecasts": true,
+    "forbid_named_individual_judgments": true,
+    "always_recommend_official_channels": true,
+    "require_engineering_referral_for_structural": true,
+    "require_professional_disclaimer": true
+  }
+}

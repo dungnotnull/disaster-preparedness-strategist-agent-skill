@@ -1,0 +1,41 @@
+{
+  "name": "disaster-preparedness-strategist",
+  "version": "1.1.0",
+  "description": "Disaster Risk Reduction & Preparedness Strategist - a Sendai-Framework-aligned skill for flood, typhoon, tsunami, earthquake, volcanic, and drought-prone regions.",
+  "license": "MIT",
+  "keywords": [
+    "disaster-risk-reduction",
+    "sendai-framework",
+    "drr",
+    "early-warning",
+    "evacuation-planning",
+    "build-back-better",
+    "vulnerability-capacity-analysis",
+    "cbdrm",
+    "drought",
+    "agent-skill"
+  ],
+  "main": "dist/config/index.js",
+  "types": "dist/config/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node dist/scripts/self-test.js",
+    "validate:all": "npm run build && node dist/scripts/validate-all.js",
+    "risk:all": "npm run build && node dist/scripts/risk-all.js",
+    "validate": "npm run build && node dist/scripts/validate.js",
+    "risk": "npm run build && node dist/scripts/risk-calculator.js"
+  },
+  "bin": {
+    "drr-validate": "dist/scripts/validate.js",
+    "drr-risk": "dist/scripts/risk-calculator.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}

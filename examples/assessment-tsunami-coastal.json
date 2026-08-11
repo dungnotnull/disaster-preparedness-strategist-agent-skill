@@ -1,0 +1,38 @@
+{
+  "assessmentId": "TSUNAMI-COASTAL-005",
+  "hazardTypes": ["tsunami"],
+  "hazards": [
+    {
+      "id": "H1",
+      "likelihood": "Moderate",
+      "intensity": "Very High",
+      "recurrenceIntervalYears": 250
+    }
+  ],
+  "exposure": [
+    {
+      "id": "E1",
+      "populationAffected": 28000,
+      "criticalAssets": 9,
+      "economicValueAtRisk": 95000000
+    }
+  ],
+  "vulnerabilities": [
+    { "id": "V1", "category": "physical", "severity": "High", "description": "Low-lying coastal settlements; lack of vertical-evacuation structures; hospital within run-up envelope" },
+    { "id": "V2", "category": "social", "severity": "High", "description": "Low natural-signs awareness; tourists unfamiliar; language barriers in alerting" },
+    { "id": "V3", "category": "economic", "severity": "High", "description": "Fishing and tourism concentrated in inundation zone; uninsured assets" },
+    { "id": "V4", "category": "environmental", "severity": "Moderate", "description": "Coral and mangrove loss reducing attenuation; degraded dunes" },
+    { "id": "V5", "category": "institutional", "severity": "Moderate", "description": "Warning chain from national to community has gaps; weak self-evacuation doctrine" }
+  ],
+  "capacities": [
+    { "id": "C1", "category": "institutional", "strength": "High", "description": "Integrated with regional tsunami-warning centre; community tsunami-ready recognition in 3 villages" },
+    { "id": "C2", "category": "individual", "strength": "Low", "description": "Natural-signs awareness low; few rehearsed routes" },
+    { "id": "C3", "category": "collective", "strength": "Moderate", "description": "Trained community wardens in 3 of 8 villages; school drills annual" },
+    { "id": "C4", "category": "infrastructure", "strength": "Low", "description": "No vertical-evacuation towers; signage partial; one elevated escape route" }
+  ],
+  "vulnerableGroups": [
+    { "group": "Beachfront tourist guests", "count": 3000, "needs": ["natural-signs briefing", "translated warnings"] },
+    { "group": "Fishing-community shoreline residents", "count": 9000, "needs": ["self-evacuation doctrine", "early relocation"] },
+    { "group": "Mobility-impaired coastal residents", "count": 600, "needs": ["accessible vertical evacuation"] }
+  ]
+}

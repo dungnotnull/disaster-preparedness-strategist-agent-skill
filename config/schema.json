@@ -1,0 +1,169 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Disaster Preparedness Strategist Configuration Schema",
+  "type": "object",
+  "required": ["version", "system", "llm", "features", "hazard_types", "guardrails"],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "Configuration version following semantic versioning"
+    },
+    "system": {
+      "type": "object",
+      "required": ["name", "environment"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "environment": {
+          "type": "string",
+          "enum": ["development", "staging", "production"]
+        },
+        "log_level": {
+          "type": "string",
+          "enum": ["debug", "info", "warn", "error"]
+        },
+        "debug_mode": {
+          "type": "boolean"
+        }
+      }
+    },
+    "llm": {
+      "type": "object",
+      "required": ["provider", "model"],
+      "properties": {
+        "provider": {
+          "type": "string",
+          "enum": ["anthropic", "openai", "custom"]
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "temperature": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "max_tokens": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200000
+        },
+        "timeout_ms": {
+          "type": "integer",
+          "minimum": 1000
+        },
+        "retry": {
+          "type": "object",
+          "properties": {
+            "max_attempts": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "backoff_ms": {
+              "type": "integer",
+              "minimum": 100
+            },
+            "exponential_base": {
+              "type": "number",
+              "minimum": 1
+            }
+          }
+        }
+      }
+    },
+    "features": {
+      "type": "object",
+      "properties": {
+        "enable_hazard_assessment": { "type": "boolean" },
+        "enable_vulnerability_capacity": { "type": "boolean" },
+        "enable_early_warning": { "type": "boolean" },
+        "enable_evacuation_planning": { "type": "boolean" },
+        "enable_resilient_infrastructure": { "type": "boolean" },
+        "enable_land_use_planning": { "type": "boolean" },
+        "enable_recovery_build_back_better": { "type": "boolean" },
+        "enable_drought_mitigation": { "type": "boolean" },
+        "enable_cbdrm": { "type": "boolean" },
+        "enable_professional_referral": { "type": "boolean" }
+      }
+    },
+    "hazard_types": {
+      "type": "object",
+      "required": ["supported_hazards"],
+      "properties": {
+        "supported_hazards": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["flood", "typhoon", "tsunami", "earthquake", "volcano", "drought", "landslide", "wildfire"]
+          },
+          "minItems": 1
+        },
+        "default_assessment_depth": {
+          "type": "string",
+          "enum": ["rapid", "standard", "comprehensive"]
+        },
+        "include_climate_projections": { "type": "boolean" }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "strict_mode": { "type": "boolean" },
+        "require_professional_disclaimer": { "type": "boolean" },
+        "max_hazards_per_assessment": { "type": "integer", "minimum": 1, "maximum": 8 },
+        "max_vulnerability_factors": { "type": "integer", "minimum": 1 },
+        "max_population_groups": { "type": "integer", "minimum": 1 },
+        "min_evidence_for_confidence": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "output": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "type": "string",
+          "enum": ["structured", "narrative", "both"]
+        },
+        "include_metadata": { "type": "boolean" },
+        "include_confidence_scores": { "type": "boolean" },
+        "include_source_attribution": { "type": "boolean" },
+        "timestamp_format": {
+          "type": "string",
+          "enum": ["ISO8601", "Unix", "RFC2822"]
+        },
+        "language": { "type": "string" }
+      }
+    },
+    "security": {
+      "type": "object",
+      "properties": {
+        "sanitize_inputs": { "type": "boolean" },
+        "max_input_length": { "type": "integer", "minimum": 1 },
+        "rate_limiting": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "max_requests_per_minute": { "type": "integer", "minimum": 1 }
+          }
+        },
+        "redact_personally_identifiable_information": { "type": "boolean" }
+      }
+    },
+    "guardrails": {
+      "type": "object",
+      "required": ["require_professional_disclaimer"],
+      "properties": {
+        "forbid_definitive_forecasts": { "type": "boolean" },
+        "forbid_named_individual_judgments": { "type": "boolean" },
+        "always_recommend_official_channels": { "type": "boolean" },
+        "require_engineering_referral_for_structural": { "type": "boolean" },
+        "require_professional_disclaimer": { "type": "boolean" }
+      }
+    }
+  }
+}

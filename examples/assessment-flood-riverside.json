@@ -1,0 +1,38 @@
+{
+  "assessmentId": "FLOOD-RIVERSIDE-001",
+  "hazardTypes": ["flood"],
+  "hazards": [
+    {
+      "id": "H1",
+      "likelihood": "High",
+      "intensity": "High",
+      "recurrenceIntervalYears": 10
+    }
+  ],
+  "exposure": [
+    {
+      "id": "E1",
+      "populationAffected": 12000,
+      "criticalAssets": 18,
+      "economicValueAtRisk": 45000000
+    }
+  ],
+  "vulnerabilities": [
+    { "id": "V1", "category": "physical", "severity": "High", "description": "60% of housing in the 50-year floodplain with weak foundations" },
+    { "id": "V2", "category": "social", "severity": "Moderate", "description": "Low flood-awareness; seasonal migrant labour dependence" },
+    { "id": "V3", "category": "economic", "severity": "High", "description": "Subsistence agriculture in floodplain; uninsured assets" },
+    { "id": "V4", "category": "environmental", "severity": "Moderate", "description": "Riparian buffer loss; upstream deforestation increasing runoff" },
+    { "id": "V5", "category": "institutional", "severity": "High", "description": "Outdated flood maps; weak floodplain zoning enforcement" }
+  ],
+  "capacities": [
+    { "id": "C1", "category": "institutional", "strength": "Moderate", "description": "National hydro-met service issues river-stage warnings" },
+    { "id": "C2", "category": "individual", "strength": "Low", "description": "Limited household preparedness; few emergency kits" },
+    { "id": "C3", "category": "collective", "strength": "Moderate", "description": "Active community flood committee and volunteer sandbagging" },
+    { "id": "C4", "category": "infrastructure", "strength": "Low", "description": "Levees at 20-year design only; drainage below design rainfall" }
+  ],
+  "vulnerableGroups": [
+    { "group": "Elderly living alone", "count": 850, "needs": ["mobility assistance", "medical"] },
+    { "group": "Mobility-impaired residents", "count": 320, "needs": ["wheelchair transport"] },
+    { "group": "Non-local-language seasonal labourers", "count": 1400, "needs": ["translated warnings"] }
+  ]
+}
